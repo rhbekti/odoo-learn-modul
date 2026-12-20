@@ -11,7 +11,7 @@ Panduan belajar pengembangan Odoo dari dasar sampai production, dalam Bahasa Ind
 
 ## Mulai dari Mana?
 
-1. Buka [00-daftar-isi.md](00-daftar-isi.md) untuk peta jalur belajar lengkap (5 tahap, 21 bab).
+1. Buka [00-daftar-isi.md](00-daftar-isi.md) untuk peta jalur belajar lengkap (5 tahap, 22 bab).
 2. Pemula: kerjakan Bab 1 sampai 10 berurutan. Bab 10 adalah proyek akhir Tahap 2.
 3. Sudah berpengalaman: pilih bab sesuai kebutuhan; setiap bab mencantumkan prasyaratnya.
 4. Migrasi dari Odoo 17 atau lebih lama: lihat tabel perbedaan versi di [RINGKASAN.md](RINGKASAN.md).
@@ -24,9 +24,9 @@ Panduan belajar pengembangan Odoo dari dasar sampai production, dalam Bahasa Ind
 | 2. Inti Pengembangan | 4–10 | Models & ORM, views, security, data & cron, inheritance, wizard, proyek Library |
 | 3. Fitur Lanjutan | 11–14 | QWeb report PDF, controller, OWL, i18n & multi-company |
 | 4. Data & Analitik | 15–16 | SQL view, materialized view, Sales Analytics |
-| 5. Profesional | 17–21 | Testing, debugging, external API, deployment, best practices |
+| 5. Profesional | 17–22 | Testing, debugging, external API, deployment, best practices, repo & module gaya OCA (Copier) |
 
-Estimasi total: ± 61 jam belajar aktif.
+Estimasi total: ± 63,5 jam belajar aktif.
 
 ### Rencana 6 Minggu (contoh)
 
@@ -37,7 +37,7 @@ Estimasi total: ± 61 jam belajar aktif.
 | 3 | 8–10 | Inheritance, wizard, dan proyek Library selesai |
 | 4 | 11–14 | Report PDF, endpoint, komponen OWL, terjemahan |
 | 5 | 15–17 | Dashboard SQL view dan test otomatis |
-| 6 | 18–21 | Debugging, API, deployment, review checklist |
+| 6 | 18–22 | Debugging, API, deployment, review checklist, repo gaya OCA |
 
 ---
 
@@ -55,7 +55,7 @@ mkdir -p addons/library_management/{models,views,security}
 touch addons/library_management/__init__.py addons/library_management/__manifest__.py
 ```
 
-Seluruh contoh memakai satu module bernama `library_management`. Nama ini konsisten dari Bab 3 sampai Bab 21.
+Seluruh contoh memakai satu module bernama `library_management`. Nama ini konsisten dari Bab 3 sampai Bab 22.
 
 ---
 
@@ -91,7 +91,7 @@ Setiap bab memakai kerangka yang sama supaya mudah dipelajari:
 ./verify.sh
 ```
 
-Skrip mengecek kelengkapan 21 bab, kesesuaian judul dengan nomor file, tautan antar-berkas, sisa sintaks lama, dan konsistensi nama module.
+Skrip mengecek kelengkapan 22 bab, kesesuaian judul dengan nomor file, tautan antar-berkas, sisa sintaks lama, dan konsistensi nama module.
 
 ---
 
@@ -112,6 +112,10 @@ Dokumentasi ini open source dan bebas dipakai untuk pembelajaran pribadi, traini
 ---
 
 ## Changelog
+
+### Version 3.1 (2026-12-20)
+- Bab baru 22: Repo & Module Gaya OCA dengan Copier (`copier copy --UNSAFE https://github.com/OCA/oca-addons-repo-template`): pertanyaan template, struktur repo, pre-commit, manifest OCA, fragmen `readme/`, CI, dan `copier update`.
+- `verify.sh`, daftar isi, dan ringkasan diperbarui untuk 22 bab.
 
 ### Version 3.0 (2026-11-24)
 - Jalur belajar disusun ulang menjadi 5 tahap; urutan bab berubah (Security → Bab 6, Data Files → Bab 7, Inheritance → Bab 8, Wizards → Bab 9, QWeb → Bab 11, Controllers → Bab 12, i18n → Bab 14, Database Views → Bab 15, Contoh Praktis → Bab 16, Testing → Bab 17, Debugging → Bab 18, External API → Bab 19, Deployment → Bab 20, Tips → Bab 21).
@@ -134,4 +138,4 @@ Dokumentasi ini open source dan bebas dipakai untuk pembelajaran pribadi, traini
 
 ---
 
-*Last updated: 2026-11-24 | Version: 3.0*
+*Last updated: 2026-12-20 | Version: 3.1*

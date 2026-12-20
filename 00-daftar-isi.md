@@ -14,9 +14,9 @@ Materi ini dibagi menjadi **5 tahap**. Setiap bab punya format yang sama: tujuan
 | 2. Inti Pengembangan | 4–10 | Model, view, security, data, inheritance, wizard, proyek akhir | ± 21 jam |
 | 3. Fitur Lanjutan | 11–14 | Report PDF, controller, OWL, i18n & multi-company | ± 13 jam |
 | 4. Data & Analitik | 15–16 | SQL view, materialized view, query SQL aman, dashboard | ± 6,5 jam |
-| 5. Profesional | 17–21 | Testing & CI/CD, debugging & profiling, API, deployment & migrasi, best practices | ± 16,5 jam |
+| 5. Profesional | 17–22 | Testing & CI/CD, debugging & profiling, API, deployment & migrasi, best practices, repo & module gaya OCA (Copier) | ± 19 jam |
 
-Total estimasi: ± 61 jam belajar aktif (di luar waktu mengerjakan latihan tambahan).
+Total estimasi: ± 63,5 jam belajar aktif (di luar waktu mengerjakan latihan tambahan).
 
 ---
 
@@ -56,7 +56,7 @@ Total estimasi: ± 61 jam belajar aktif (di luar waktu mengerjakan latihan tamba
 | [15](15-database-views-filtering.md) | Database Views (SQL & materialized), query aman `odoo.tools.SQL`, filtering inherited model | Bab 4, 5, 6, 10 | ± 3,5 jam |
 | [16](16-contoh-praktis-views.md) | Contoh praktis: Sales Analytics Dashboard | Bab 5, 6, 7, 15 | ± 3 jam |
 
-## Tahap 5: Profesional (Bab 17–21)
+## Tahap 5: Profesional (Bab 17–22)
 
 | Bab | Topik | Prasyarat | Estimasi |
 |-----|-------|-----------|----------|
@@ -64,7 +64,8 @@ Total estimasi: ± 61 jam belajar aktif (di luar waktu mengerjakan latihan tamba
 | [18](18-debugging-troubleshooting.md) | Debugging & Troubleshooting: dev mode, shell, log, profiling, error umum | Bab 2, 10, 17 | ± 3 jam |
 | [19](19-external-api.md) | External API: XML-RPC & JSON-RPC (+ catatan JSON-2 di Odoo 19) | Bab 4, 10, 12 | ± 2,5 jam |
 | [20](20-deployment-performance.md) | Deployment & Performance: Nginx, workers, PostgreSQL, cache ORM, monitoring, install tanpa Docker, migrasi versi | Bab 1, 2, 4, 10 | ± 5 jam |
-| [21](21-tips-best-practices.md) | Tips, Best Practices & Checklist (bab penutup) | Bab 4, 5, 6, 8, 10, 15, 20 | ± 2,5 jam |
+| [21](21-tips-best-practices.md) | Tips, Best Practices & Checklist | Bab 4, 5, 6, 8, 10, 15, 20 | ± 2,5 jam |
+| [22](22-oca-module-template.md) | Repo & Module Gaya OCA: `copier copy` oca-addons-repo-template, pre-commit, manifest OCA, `readme/`, CI, `copier update` | Bab 1, 3, 10, 17 | ± 2,5 jam |
 
 ---
 
@@ -89,6 +90,7 @@ Total estimasi: ± 61 jam belajar aktif (di luar waktu mengerjakan latihan tamba
 - Butuh laporan/analitik dari SQL → Bab 15 dan 16
 - Butuh integrasi dari luar Odoo → Bab 19
 - Butuh naik ke production → Bab 20
+- Butuh repo/module standar OCA (pre-commit, CI, README otomatis) → Bab 22
 
 **Tim:** pakai Bab 21 sebagai standar coding dan checklist, serta Bab 17 untuk quality assurance.
 
@@ -108,6 +110,7 @@ Seluruh contoh memakai satu module bernama `library_management` (Library Managem
 | Python | 3.10+ |
 | PostgreSQL | 12+ (Odoo 18), 13+ (Odoo 19) |
 | Docker | Compose v2 |
+| Copier | 9+ (Bab 22) |
 | OWL | 2.x |
 | wkhtmltopdf | 0.12.6 |
 

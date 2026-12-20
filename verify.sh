@@ -40,6 +40,7 @@ chapters=(
     "19-external-api.md"
     "20-deployment-performance.md"
     "21-tips-best-practices.md"
+    "22-oca-module-template.md"
 )
 support=("README.md" "00-daftar-isi.md" "RINGKASAN.md")
 

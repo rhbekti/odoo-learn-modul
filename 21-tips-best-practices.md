@@ -1,6 +1,6 @@
 # Bab 21: Tips, Best Practices & Checklist
 
-> **Tahap:** 5 Profesional (bab penutup) | **Prasyarat:** Bab 4, 5, 6, 8, 10, 15, 20 | **Estimasi:** ± 2,5 jam | **Versi:** Odoo 18 (catatan Odoo 19)
+> **Tahap:** 5 Profesional | **Prasyarat:** Bab 4, 5, 6, 8, 10, 15, 20 | **Estimasi:** ± 2,5 jam | **Versi:** Odoo 18 (catatan Odoo 19)
 
 ## Tujuan Belajar
 
@@ -442,4 +442,4 @@ Butuh sesuatu cepat? Konvensi: bab ini. Query lambat dan monitoring (`pg_stat_st
 
 ## Langkah Selanjutnya
 
-Kamu sudah melewati seluruh jalur kursus. Langkah berikutnya: bangun module sendiri dari kebutuhan nyata, tulis test-nya (Bab 17), deploy ke staging memakai Bab 20, lalu terus merujuk dokumentasi resmi Odoo 18/19 dan coding guidelines untuk detail yang tidak dibahas di sini.
+Kamu sudah melewati seluruh jalur kursus inti. Bab 22 (opsional) membahas cara menyiapkan repo dan module gaya OCA dengan Copier: [Bab 22](22-oca-module-template.md). Langkah berikutnya: bangun module sendiri dari kebutuhan nyata, tulis test-nya (Bab 17), deploy ke staging memakai Bab 20, lalu terus merujuk dokumentasi resmi Odoo 18/19 dan coding guidelines untuk detail yang tidak dibahas di sini.

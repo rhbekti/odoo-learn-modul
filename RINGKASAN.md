@@ -34,13 +34,14 @@ Dokumen ini dipakai untuk mengulang materi dan sebagai cheat sheet perbedaan ver
 - **Bab 15:** SQL view = model `_auto = False` yang dibuat di `init()`; materialized view perlu di-refresh (misalnya lewat cron).
 - **Bab 16:** contoh dashboard penjualan lengkap dengan pivot dan graph.
 
-### Tahap 5: Profesional (Bab 17–21)
+### Tahap 5: Profesional (Bab 17–22)
 
 - **Bab 17:** `TransactionCase` untuk logika, `HttpCase` untuk controller dan tour, `Form` untuk menguji onchange.
 - **Bab 18:** developer mode, Odoo shell, log, `pdb`, dan daftar error umum.
 - **Bab 19:** akses dari luar lewat XML-RPC/JSON-RPC; Odoo tidak punya REST API bawaan.
 - **Bab 20:** production = workers, `proxy_mode`, Nginx dengan SSL dan websocket, tuning PostgreSQL, backup.
 - **Bab 21:** konvensi, pola yang dianjurkan, anti-pattern, dan checklist akhir.
+- **Bab 22:** `copier copy` dari `oca-addons-repo-template` membuat repo addons (pre-commit, ruff, pylint-odoo, CI); module dibuat di dalamnya dengan manifest gaya OCA dan README dari fragmen `readme/`.
 
 ---
 
